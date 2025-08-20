@@ -1,0 +1,201 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Modern Component Library Design System
+All colors MUST be HSL for consistent theming.
+*/
+
+@layer base {
+  :root {
+    /* Base Colors */
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+
+    /* Surface Colors */
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+
+    /* Brand Colors - Modern Purple/Blue Gradient */
+    --primary: 250 84% 54%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 250 100% 70%;
+    --primary-dark: 250 84% 44%;
+
+    /* Secondary Colors */
+    --secondary: 240 4.8% 95.9%;
+    --secondary-foreground: 240 5.9% 10%;
+
+    /* Utility Colors */
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 240 3.8% 46.1%;
+    --accent: 240 4.8% 95.9%;
+    --accent-foreground: 240 5.9% 10%;
+
+    /* Status Colors */
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 98%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 98%;
+
+    /* Input System */
+    --input-background: 0 0% 100%;
+    --input-border: 240 5.9% 90%;
+    --input-border-hover: 240 5.9% 80%;
+    --input-border-focus: 250 84% 54%;
+    --input-border-error: 0 84.2% 60.2%;
+    --input-text: 240 10% 3.9%;
+    --input-placeholder: 240 3.8% 46.1%;
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(240 3.8% 46.1% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(240 3.8% 46.1% / 0.1), 0 2px 4px -1px hsl(240 3.8% 46.1% / 0.06);
+    --shadow-focus: 0 0 0 3px hsl(250 84% 54% / 0.12);
+    --shadow-error: 0 0 0 3px hsl(0 84.2% 60.2% / 0.12);
+
+    /* Border System */
+    --border: 240 5.9% 90%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 250 84% 54%;
+
+    /* Border Radius */
+    --radius-sm: 0.375rem;
+    --radius: 0.5rem;
+    --radius-md: 0.75rem;
+    --radius-lg: 1rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Base Colors */
+    --background: 240 10% 3.9%;
+    --foreground: 0 0% 98%;
+
+    /* Surface Colors */
+    --card: 240 10% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 0 0% 98%;
+
+    /* Brand Colors */
+    --primary: 250 84% 64%;
+    --primary-foreground: 240 10% 3.9%;
+    --primary-light: 250 100% 80%;
+    --primary-dark: 250 84% 54%;
+
+    /* Secondary Colors */
+    --secondary: 240 3.7% 15.9%;
+    --secondary-foreground: 0 0% 98%;
+
+    /* Utility Colors */
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%;
+    --accent: 240 3.7% 15.9%;
+    --accent-foreground: 0 0% 98%;
+
+    /* Status Colors */
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --success: 142 76% 46%;
+    --success-foreground: 240 10% 3.9%;
+    --warning: 38 92% 60%;
+    --warning-foreground: 240 10% 3.9%;
+
+    /* Input System */
+    --input-background: 240 3.7% 15.9%;
+    --input-border: 240 3.7% 25.9%;
+    --input-border-hover: 240 5% 34.9%;
+    --input-border-focus: 250 84% 64%;
+    --input-border-error: 0 62.8% 30.6%;
+    --input-text: 0 0% 98%;
+    --input-placeholder: 240 5% 64.9%;
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(240 3.8% 0% / 0.1);
+    --shadow-md: 0 4px 6px -1px hsl(240 3.8% 0% / 0.2), 0 2px 4px -1px hsl(240 3.8% 0% / 0.12);
+    --shadow-focus: 0 0 0 3px hsl(250 84% 64% / 0.15);
+    --shadow-error: 0 0 0 3px hsl(0 62.8% 30.6% / 0.15);
+
+    /* Border System */
+    --border: 240 3.7% 25.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 250 84% 64%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  /* Custom component animations */
+  .animate-scale-in {
+    animation: scale-in 0.2s ease-out;
+  }
+
+  .animate-fade-in {
+    animation: fade-in 0.3s ease-out;
+  }
+
+  /* Input field transitions */
+  .input-transition {
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  /* Focus visible improvements */
+  .focus-visible:focus-visible {
+    outline: 2px solid transparent;
+    outline-offset: 2px;
+  }
+}
+
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

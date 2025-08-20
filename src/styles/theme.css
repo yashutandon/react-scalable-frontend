@@ -1,0 +1,23 @@
+:root {
+  --color-bg: #ffffff;
+  --color-fg: #0b0f14;
+  --color-muted: #6b7280;
+  --color-border: #e5e7eb;
+  --color-primary: #2563eb;
+  --radius: 0.75rem;
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-3: 0.75rem;
+  --spacing-4: 1rem;
+  --spacing-6: 1.5rem;
+  --input-bg: #ffffff;
+}
+
+.dark {
+  --color-bg: #0b0f14;
+  --color-fg: #f3f4f6;
+  --color-muted: #9ca3af;
+  --color-border: #1f2937;
+  --color-primary: #60a5fa;
+  --input-bg: #0f172a;
+}
